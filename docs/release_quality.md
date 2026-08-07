@@ -15,6 +15,6 @@ Before making a release public:
 - add the release DOI to `CITATION.cff` when available.
 
 Passing numerical tests does not by itself establish public-release readiness.
-The repository remains a release candidate until every item above is captured
-in a public commit and the validation archive identified in `validation.md` is
-deposited alongside the release.
+The validation archive identified in `validation.md` is deposited with
+`v0.1.0-rc1`. The repository remains a release candidate until the remaining
+items above are satisfied and the stable-release claim boundary is approved.

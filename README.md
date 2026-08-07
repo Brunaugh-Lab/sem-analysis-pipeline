@@ -61,9 +61,11 @@ and [release-quality gates](docs/release_quality.md).
 | Paired-field external-aggregate aspect ratio | Release candidate; synthetic challenge completed |
 | Additional size, shape, roughness, texture, or particle-level endpoints | Not implemented |
 
-The full blinded challenge corpus and scorer must be deposited with the first
-public release before this status is changed to `Validated`. Future capabilities
-must have an explicit endpoint, sampling unit, abstention
+The full blinded challenge corpus and scorer are attached to the
+[`v0.1.0-rc1` prerelease](https://github.com/Brunaugh-Lab/sem-analysis-pipeline/releases/tag/v0.1.0-rc1).
+The capability remains a release candidate pending independent reproduction
+from that archive and approval of a stable release. Future capabilities must
+have an explicit endpoint, sampling unit, abstention
 policy, known-truth validation, example data, and tests before being described
 as validated. A generic repository name does not imply that every conceivable
 SEM measurement is currently supported.

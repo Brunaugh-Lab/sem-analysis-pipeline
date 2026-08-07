@@ -26,12 +26,12 @@ debris, uncertain calibration, rotation, drift, or geometric distortion.
 
 The frozen challenge identifiers, hashes, and aggregate results are recorded in
 `validation/paired_real_envelope/summary.json`. The 60-image challenge corpus,
-private truth masks, generator, and independent scorer remain a required public
-archive artifact for the first release. The complete frozen ZIP is 47 MB with
+private truth masks, generator, and independent scorer are deposited with the
+[`v0.1.0-rc1` prerelease](https://github.com/Brunaugh-Lab/sem-analysis-pipeline/releases/tag/v0.1.0-rc1).
+The complete frozen ZIP is 47 MB with
 SHA-256 `7ea6207e8f622917202a7565d6a09ae8d6a42d27822b26636e0f3749073a3541`.
-Until that archive is deposited, these
-results are an internal candidate-validation record and are not independently
-regenerable from this repository alone.
+The release remains a candidate until that archive is independently reproduced
+and the stable-release claim boundary is approved.
 
 The distributed tests directly enforce acceptance and accuracy for four clean
 known outlines, image abstention, workflow-level paired-IoU rejection, both
