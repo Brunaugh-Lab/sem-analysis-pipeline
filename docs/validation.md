@@ -44,6 +44,10 @@ byte-identically, reran the tagged package, and reproduced every reported
 synthetic metric exactly. A separate Claude Code pass rescored an independently
 regenerated set of accepted prediction masks and produced the released
 single-image score report byte-for-byte.
+After the frozen prediction and score artifacts were attached, a second fresh
+public-only download audit verified every asset digest and prediction-mask hash
+and regenerated both released score reports byte-for-byte. The synthetic
+release-candidate evidence is therefore self-contained.
 Nine private-manifest floating-point amplitudes differed by at most
 `6.94e-18` when regenerated in the independent environment, so the regenerated
 private commitment was not byte-identical even though all rendered images and

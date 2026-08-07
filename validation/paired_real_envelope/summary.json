@@ -23,6 +23,7 @@
     "fresh_score_report_sha256": "154e3552eff82db1720167f0d9686cc6f0949620e757ca18b5ba57e3b21a2758",
     "public_images_byte_identical": 60,
     "truth_masks_byte_identical": 60,
+    "frozen_score_reports_reproduced_byte_identically": true,
     "synthetic_claims_reproduced": true,
     "generator_serialization_note": "Nine private-manifest harmonic amplitudes differed by at most 6.94e-18; rendered images and masks were byte-identical."
   },
