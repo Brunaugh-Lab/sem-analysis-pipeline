@@ -1,0 +1,3 @@
+image_path,image_id,physical_field_id,mount_id,magnification,um_per_px,analysis_role,usable_height_px
+images/example_field_primary.png,example-primary,example-field,mount-1,10000,0.009433962264150943,primary,256
+images/example_field_secondary.png,example-secondary,example-field,mount-1,7500,0.0125,secondary,193

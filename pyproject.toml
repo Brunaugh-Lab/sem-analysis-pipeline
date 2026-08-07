@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sem-analysis-pipeline"
+version = "0.1.0"
+description = "Calibrated and auditable analysis of scanning electron micrographs."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Brunaugh Lab"}]
+keywords = ["SEM", "image analysis", "morphometry", "aspect ratio"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Image Processing",
+]
+dependencies = [
+  "numpy>=1.24,<3",
+  "pandas>=2.0,<4",
+  "Pillow>=9.0,<13",
+  "scipy>=1.10,<2",
+  "scikit-image>=0.22,<0.27",
+]
+
+[project.optional-dependencies]
+dev = ["build>=1.2", "pytest>=8", "ruff>=0.9", "twine>=5"]
+
+[project.scripts]
+sem = "sem_pipeline.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Brunaugh-Lab/sem-analysis-pipeline"
+Issues = "https://github.com/Brunaugh-Lab/sem-analysis-pipeline/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

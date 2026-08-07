@@ -1,0 +1,17 @@
+physical_field_id,mount_id,secondary_image_id,primary_image_id,automatic_disposition
+rep1-stage-13,rep1,CFZ_Rep1_A7_7500_2,CFZ_Rep1_A7_10000_2,paired_outline_iou_below_0.85
+rep1-stage-05,rep1,CFZ_Rep1_A3_7500_2,CFZ_Rep1_A3_10000_2,paired_outline_iou_below_0.85
+rep1-stage-08,rep1,CFZ_Rep1_A5_7500_1,CFZ_Rep1_A5_10000_1,both_single_images_abstained
+rep1-stage-03,rep1,CFZ_Rep1_A2_7500_1,CFZ_Rep1_A2_10000_1,both_single_images_abstained
+rep1-stage-02,rep1,CFZ_Rep1_A1_7500_2,CFZ_Rep1_A1_10000_2,paired_outline_iou_below_0.85
+rep2-stage-09,rep2,CFZ_Rep2_A6_7500_2,CFZ_Rep2_A6_10000_2,both_single_images_abstained
+rep2-stage-07,rep2,CFZ_Rep2_A5_7500_2,CFZ_Rep2_A5_10000_2,single_image_discordance
+rep2-stage-05,rep2,CFZ_Rep2_A4_7500_2,CFZ_Rep2_A4_10000_2,single_image_discordance
+rep2-stage-10,rep2,CFZ_Rep2_A7_7500_1,CFZ_Rep2_A7_10000_1,paired_outline_iou_below_0.85
+rep2-stage-08,rep2,CFZ_Rep2_A6_7500_1,CFZ_Rep2_A6_10000_1,single_image_discordance
+rep3-stage-02,rep3,CFZ_Rep7_A1_7500_1,CFZ_Rep3_A7_10000_1,paired_outline_iou_below_0.85
+rep3-stage-07,rep3,CFZ_Rep3_A5_7500_1,CFZ_Rep3_A5_10000_1,single_image_discordance
+rep3-stage-04,rep3,CFZ_Rep3_A3_7500_1,CFZ_Rep3_A3_10000_1,paired_outline_iou_below_0.85
+rep3-stage-09,rep3,CFZ_Rep3_A6_7500_1,CFZ_Rep3_A1_10000_2,single_image_discordance
+rep3-stage-05,rep3,CFZ_Rep3_A4_7500_1,CFZ_Rep3_A4_10000_1,single_image_discordance
+rep3-stage-06,rep3,CFZ_Rep3_A4_7500_2,CFZ_Rep3_A4_10000_2,single_image_discordance

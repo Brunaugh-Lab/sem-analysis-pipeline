@@ -1,0 +1,4 @@
+profile = "aggregate_aspect_ratio_v1"
+primary_role = "primary"
+secondary_role = "secondary"
+paired_mask_iou_min = 0.85

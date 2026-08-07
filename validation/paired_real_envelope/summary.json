@@ -1,0 +1,31 @@
+{
+  "challenge_status": "completed_internal_archive_pending_public_deposit",
+  "expected_images": 60,
+  "expected_pairs": 30,
+  "fixed_calibration": {
+    "height_px": 960,
+    "higher_um_per_px": 0.009433962264150943,
+    "lower_um_per_px": 0.0125,
+    "width_px": 1280
+  },
+  "hashes": {
+    "complete_frozen_archive_sha256": "7ea6207e8f622917202a7565d6a09ae8d6a42d27822b26636e0f3749073a3541",
+    "private_manifest_commitment": "2b00a825aec33f5f675a9fd01bec69d97b784f35286ab6c56b0135d39fd260dc",
+    "public_image_set_sha256": "2bcbd99c780670d4f5d4051679655edc7f688b99cab2f6d6aeb450560cbb3562",
+    "public_manifest_sha256": "67b9f7ac4077904fcc183cd7f14da6736d685db8505591246ebd281316e633d6",
+    "source_bundle_sha256": "316e32b94c4e15420404279e4df20cc3d3829a49c311233b78929bff7104c7b3"
+  },
+  "pair_accepted_results": {
+    "complete_pairs": 8,
+    "images": 16,
+    "mean_iou": 0.9879904719871192,
+    "mean_symmetric_relative_aspect_ratio_difference": 0.006080383126364601,
+    "maximum_symmetric_relative_aspect_ratio_difference": 0.015593897173104526
+  },
+  "single_image_results": {
+    "accepted_images": 33,
+    "mean_iou": 0.9862044011040261,
+    "minimum_iou": 0.9566219170996638,
+    "maximum_absolute_relative_aspect_ratio_error": 0.02690251123069128
+  }
+}

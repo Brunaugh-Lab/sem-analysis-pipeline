@@ -1,0 +1,34 @@
+{
+  "accepted_primary_values_compared": 16,
+  "accepted_secondary_values_compared": 16,
+  "all_stage_matched_fields_audit_sha256": "bba824ce9ac90afbbb0a76fbff354937a2e7a43c634d759da5a8f71be3211802",
+  "batch_run_manifest_sha256": [
+    "10a1579a5e15558f3e4d4b1b513cc4d7c1515cee00b535057e43138c3aab3984",
+    "82a8df816148c7b0cac480294979b416fcda984ca2912b7c76a5f7d5a0b10977",
+    "2be44aa64b721c7215e27563355ca3fe425470f5b44bc582327080a4e259bca6",
+    "be1e75ff7fae771cf2a5f5c61ed0ad5539c4af8fc4d469b81282d4932fcb8e21"
+  ],
+  "disposition_mismatches": 0,
+  "max_absolute_paired_iou_delta": 0.0,
+  "max_absolute_primary_aspect_ratio_delta": 0.0,
+  "max_absolute_secondary_aspect_ratio_delta": 0.0,
+  "paired_iou_values_compared": 22,
+  "prior_accepted_fields": 16,
+  "public_runner_accepted_fields": 16,
+  "runtime": {
+    "dependencies": {
+      "Pillow": "12.3.0",
+      "numpy": "2.5.1",
+      "pandas": "3.0.5",
+      "scikit-image": "0.26.0",
+      "scipy": "1.18.0"
+    },
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "python": "3.12.13"
+  },
+  "screened_fields": 32,
+  "software_source_sha256": "f037eec62af7a6d3014eb0b4c4791984919615a2c96330efa916ae25c285af22",
+  "source_images": 64,
+  "source_match_for_all_batches": true,
+  "verified_output_hashes_for_all_batches": true
+}
