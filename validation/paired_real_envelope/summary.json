@@ -1,5 +1,5 @@
 {
-  "challenge_status": "completed_internal_archive_pending_public_deposit",
+  "challenge_status": "public_prerelease_deposited_and_independently_reproduced",
   "expected_images": 60,
   "expected_pairs": 30,
   "fixed_calibration": {
@@ -10,10 +10,21 @@
   },
   "hashes": {
     "complete_frozen_archive_sha256": "7ea6207e8f622917202a7565d6a09ae8d6a42d27822b26636e0f3749073a3541",
+    "frozen_predictions_archive_sha256": "0ac1166024c34826f88b40d98ae7f24d27da5d4f74fe131fe2175643844c423e",
     "private_manifest_commitment": "2b00a825aec33f5f675a9fd01bec69d97b784f35286ab6c56b0135d39fd260dc",
     "public_image_set_sha256": "2bcbd99c780670d4f5d4051679655edc7f688b99cab2f6d6aeb450560cbb3562",
     "public_manifest_sha256": "67b9f7ac4077904fcc183cd7f14da6736d685db8505591246ebd281316e633d6",
+    "paired_score_report_sha256": "21d6ed9869d14621aaef1fadb8f0dee09a0aa914fac03af0340ed76cc36ebf9e",
+    "single_image_score_report_sha256": "154e3552eff82db1720167f0d9686cc6f0949620e757ca18b5ba57e3b21a2758",
     "source_bundle_sha256": "316e32b94c4e15420404279e4df20cc3d3829a49c311233b78929bff7104c7b3"
+  },
+  "independent_reproduction": {
+    "environment": "macOS arm64, Python 3.12.13",
+    "fresh_score_report_sha256": "154e3552eff82db1720167f0d9686cc6f0949620e757ca18b5ba57e3b21a2758",
+    "public_images_byte_identical": 60,
+    "truth_masks_byte_identical": 60,
+    "synthetic_claims_reproduced": true,
+    "generator_serialization_note": "Nine private-manifest harmonic amplitudes differed by at most 6.94e-18; rendered images and masks were byte-identical."
   },
   "pair_accepted_results": {
     "complete_pairs": 8,
