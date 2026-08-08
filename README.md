@@ -1,5 +1,7 @@
 # SEM Analysis Pipeline
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21845095.svg)](https://doi.org/10.5281/zenodo.21845095)
+
 `sem-analysis-pipeline` is a framework for calibrated, auditable analysis of
 scanning electron micrographs. The repository has a deliberately generic name
 so independently validated capabilities can be added over time.
@@ -83,3 +85,10 @@ python scripts/check_public_release_boundary.py
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Citation
+
+For results produced with v0.1.0, cite:
+
+> Brunaugh, A. (2026). *SEM Analysis Pipeline* (Version v0.1.0) [Computer
+> software]. Zenodo. https://doi.org/10.5281/zenodo.21845096

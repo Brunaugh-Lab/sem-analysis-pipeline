@@ -3,6 +3,8 @@ message: "Please cite the archived software release corresponding to the version
 title: "SEM Analysis Pipeline"
 type: software
 version: 0.1.0
+doi: "10.5281/zenodo.21845096"
+date-released: 2026-08-08
 license: MIT
 authors:
   - family-names: Brunaugh
