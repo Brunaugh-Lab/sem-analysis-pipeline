@@ -1,4 +1,4 @@
-# Candidate validation record for `aggregate_aspect_ratio_v1`
+# Validation record for `aggregate_aspect_ratio_v1`
 
 The workflow was challenged against synthetic images whose hidden masks and
 aspect ratios were known independently of segmentation.
@@ -28,7 +28,7 @@ The frozen challenge identifiers, hashes, and aggregate results are recorded in
 `validation/paired_real_envelope/summary.json`. The 60-image challenge corpus,
 private truth masks, generator, independent scorer, frozen predictions, and
 score reports are deposited with the
-[`v0.1.0-rc1` prerelease](https://github.com/Brunaugh-Lab/sem-analysis-pipeline/releases/tag/v0.1.0-rc1).
+[`v0.1.0` release](https://github.com/Brunaugh-Lab/sem-analysis-pipeline/releases/tag/v0.1.0).
 The complete frozen challenge ZIP has SHA-256
 `7ea6207e8f622917202a7565d6a09ae8d6a42d27822b26636e0f3749073a3541`;
 the prediction ZIP and single-image and paired score reports have SHA-256
@@ -47,13 +47,12 @@ single-image score report byte-for-byte.
 After the frozen prediction and score artifacts were attached, a second fresh
 public-only download audit verified every asset digest and prediction-mask hash
 and regenerated both released score reports byte-for-byte. The synthetic
-release-candidate evidence is therefore self-contained.
+release evidence is therefore self-contained.
 Nine private-manifest floating-point amplitudes differed by at most
 `6.94e-18` when regenerated in the independent environment, so the regenerated
 private commitment was not byte-identical even though all rendered images and
 masks were. This is a portability limitation of the generator serialization,
-not a difference in the validated image corpus. The release remains a candidate
-until the stable-release claim boundary is approved.
+not a difference in the validated image corpus.
 
 The distributed tests directly enforce acceptance and accuracy for four clean
 known outlines, image abstention, workflow-level paired-IoU rejection, both

@@ -4,9 +4,9 @@
 scanning electron micrographs. The repository has a deliberately generic name
 so independently validated capabilities can be added over time.
 
-## Current release-candidate capability
+## Current capability
 
-The unreleased 0.1 candidate provides one frozen workflow: **paired-acquisition external-
+Version 0.1.0 provides one frozen workflow: **paired-acquisition external-
 aggregate aspect ratio**. It segments one external two-dimensional aggregate
 silhouette per image, automatically abstains when image evidence is inadequate,
 and requires agreement between two images of the same physical field.
@@ -58,14 +58,14 @@ and [release-quality gates](docs/release_quality.md).
 
 | Capability | Status |
 |---|---|
-| Paired-field external-aggregate aspect ratio | Release candidate; synthetic challenge completed |
+| Paired-field external-aggregate aspect ratio | Stable v0.1.0; synthetic challenge independently reproduced |
 | Additional size, shape, roughness, texture, or particle-level endpoints | Not implemented |
 
 The full blinded challenge corpus and scorer are attached to the
-[`v0.1.0-rc1` prerelease](https://github.com/Brunaugh-Lab/sem-analysis-pipeline/releases/tag/v0.1.0-rc1).
-The capability remains a release candidate pending independent reproduction
-from that archive and approval of a stable release. Future capabilities must
-have an explicit endpoint, sampling unit, abstention
+[`v0.1.0` release](https://github.com/Brunaugh-Lab/sem-analysis-pipeline/releases/tag/v0.1.0).
+Independent public-only reproduction of the frozen validation archive and
+reported synthetic metrics is documented in the validation record. Future
+capabilities must have an explicit endpoint, sampling unit, abstention
 policy, known-truth validation, example data, and tests before being described
 as validated. A generic repository name does not imply that every conceivable
 SEM measurement is currently supported.

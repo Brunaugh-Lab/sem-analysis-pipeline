@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "This is unreleased citation metadata; cite the archived release once one exists."
+message: "Please cite the archived software release corresponding to the version used."
 title: "SEM Analysis Pipeline"
 type: software
 version: 0.1.0
